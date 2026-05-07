@@ -1,0 +1,16 @@
+[
+  {
+    "member_id": 1,
+    "name": "Usama Raouf",
+    "age": 32,
+    "membership_type": "Basic",
+    "join_date": "2026-05-07"
+  },
+  {
+    "member_id": 2,
+    "name": "Muhammad Soban",
+    "age": 18,
+    "membership_type": "Premium",
+    "join_date": "2026-05-07"
+  }
+]
